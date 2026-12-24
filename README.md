@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GorleJansi&label=Profile+Views&color=2196F3&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/GorleJansi?label=Followers&style=for-the-badge&color=2196F3" />
+  <img src="https://komarev.com/ghpvc/?username=vija-web&label=Profile+Views&color=2196F3&style=for-the-badge" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/vija-web?label=Followers&style=for-the-badge&color=2196F3" />
 </p>
 
 ---
