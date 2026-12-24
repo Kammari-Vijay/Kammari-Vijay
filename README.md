@@ -3,20 +3,20 @@
 </div>
 
 <h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px"/> Hi, I'm Jansi Gorle
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px"/> Hi, I'm Vijay Kammari
 </h1>
 
-<h3 align="center">Technical Consulting Engineer @ Cisco | DevOps & Cloud Engineer</h3>
+<h3 align="center">DevSecOps Engineer @ Renault Group | DevSecOps & Cloud Engineer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2196F3&center=true&vCenter=true&width=700&lines=Building+Resilient+Cloud+Infrastructure+%E2%98%81%EF%B8%8F;Automating+Everything+with+Terraform+%E2%9A%99%EF%B8%8F;Orchestrating+Containers+with+Kubernetes+%F0%9F%9A%A2;Driving+Reliability+%26+Observability+%F0%9F%93%8A" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gorlejansi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://hashnode.com/@jansigorle"><img src="https://img.shields.io/badge/Hashnode-Blogs-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vijay-kammari/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://hashnode.com/@kammari922"><img src="https://img.shields.io/badge/Hashnode-Blogs-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" /></a>
   <a href="https://drive.google.com/drive/folders/1LFNwn0-y2SLu5mmu47eIsWP1o4IxqWpF"><img src="https://img.shields.io/badge/Handwritten_Notes-Drive-34A853?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
-  <a href="mailto:gorlejansi2001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:kammarivijay8@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -29,12 +29,12 @@
 ## 🚀 About Me
 
 ```yaml
-name: Jansi Gorle
-role: Technical Consulting Engineer @ Cisco
-experience: 3+ years
-location: Hyderabad, India 🇮🇳
+name: Vijay Kammari
+role: DevSecOps Engineer @ Renault Group
+experience: 2+ years
+location: Chennai, India 🇮🇳
 focus_areas:
-  - Cloud Infrastructure (AWS & Azure)
+  - Cloud Infrastructure (AWS)
   - Site Reliability Engineering
   - CI/CD Automation & GitOps
   - Kubernetes & Container Orchestration
@@ -43,46 +43,9 @@ currently_learning:
   - Advanced Kubernetes (CKA prep)
   - AI/LLM Integration in DevOps Workflows
   - Platform Engineering
-currently_building:
-  - AI-powered Case Summary Agent (FastAPI + AWS Lambda + LLM)
-  - Automating support workflows with GenAI for faster incident triage
 ask_me_about: ["AWS", "Terraform", "Kubernetes", "DevOps", "SRE"]
 fun_fact: "I believe great infrastructure is invisible — until it isn't."
 ```
-
----
-
-## 💼 Career Highlights
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🏢 Cisco Systems</h3>
-      <p><i>Technical Consulting Engineer • Feb 2023 – Present</i></p>
-      <ul>
-        <li>⚡ <b>99.9% uptime</b> via Zabbix + Grafana monitoring</li>
-        <li>💰 <b>15% AWS cost reduction</b> through resource optimization</li>
-        <li>🚀 <b>40% latency reduction</b> on production workloads</li>
-        <li>🔐 <b>25% fewer security risks</b> via IAM hardening</li>
-        <li>📦 <b>30% faster delivery</b> with Jenkins CI/CD</li>
-        <li>🎯 <b>95% SLA compliance</b> on incident resolution</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <h3>🤖 Featured Project</h3>
-      <p><b>AI-Powered Case Summary Bot</b></p>
-      <p>Serverless bot integrating ServiceNow with LLM via AWS Lambda + FastAPI. <b>Reduced case review time by 70%</b> for support engineers.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>AWS Lambda</code> <code>ServiceNow</code> <code>LLM</code></p>
-      <br/>
-      <p><b>🏆 Certifications</b></p>
-      <ul>
-        <li>AWS Certified Solutions Architect – Associate</li>
-        <li>AWS Certified AI Practitioner</li>
-        <li>AWS Essentials of Prompt Engineering</li>
-      </ul>
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -128,16 +91,16 @@ fun_fact: "I believe great infrastructure is invisible — until it isn't."
 ## 📈 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=GorleJansi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2196F3&icon_color=2196F3&text_color=FFFFFF"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=GorleJansi&theme=tokyonight&hide_border=true&background=0D1117&ring=2196F3&fire=2196F3&currStreakLabel=2196F3"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vija-web&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2196F3&icon_color=2196F3&text_color=FFFFFF"/>
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=vija-web&theme=tokyonight&hide_border=true&background=0D1117&ring=2196F3&fire=2196F3&currStreakLabel=2196F3"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GorleJansi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2196F3&text_color=FFFFFF" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vija-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2196F3&text_color=FFFFFF" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=GorleJansi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
+  <img src="https://github-profile-trophy.vercel.app/?username=vija-web&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
 </div>
 
 ---
@@ -160,7 +123,7 @@ fun_fact: "I believe great infrastructure is invisible — until it isn't."
 
 ### ✨ Let's Build Something Reliable Together!
 
-<a href="https://www.linkedin.com/in/gorlejansi/">
+<a href="https://www.linkedin.com/in/vijay-kammari/">
   <img src="https://img.shields.io/badge/Open_to_Opportunities-DevOps_%7C_SRE_%7C_Cloud-success?style=for-the-badge&logo=handshake&logoColor=white"/>
 </a>
 
